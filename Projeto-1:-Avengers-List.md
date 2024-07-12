@@ -40,7 +40,7 @@
 
 •  Empurra o view controller de detalhes para o navigation controller para exibir a tela de detalhe.
 
-6. **formatFileName(_:)****:** Formata o nome do arquivo removendo prefixos e extensões, substituindo hífens por espaços e capitalizando as palavras.
+6. **formatFileName(_:):** Formata o nome do arquivo removendo prefixos e extensões, substituindo hífens por espaços e capitalizando as palavras.
 
   
 
