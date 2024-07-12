@@ -12,9 +12,9 @@
 
   
 
-1. **Variável** ***pictures***:** Um array que armazenará os nomes dos arquivos de imagem que começam com “avengers”.
+1. **Variável** ***pictures***: Um array que armazenará os nomes dos arquivos de imagem que começam com “avengers”.
 
-2. **viewDidLoad()**:**
+2. **viewDidLoad()**:
 
 •  Configura a barra de navegação para usar títulos grandes.
 
