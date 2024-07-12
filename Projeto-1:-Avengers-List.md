@@ -26,13 +26,13 @@
 
 3. **tableView(_:numberOfRowsInSection:):** Retorna o número de imagens no array pictures.
 
-4. **tableView(_:cellForRowAt:)****:**
+4. **tableView(_:cellForRowAt:):**
 
 •  Cria e configura as células da tabela.
 
 •  Define o texto da célula como o nome formatado da imagem correspondente.
 
-5. **tableView(_:didSelectRowAt:)****:**
+5. **tableView(_:didSelectRowAt:):**
 
 •  Tenta instanciar o view controller de detalhes (DetailViewController) usando o storyboard.
 
