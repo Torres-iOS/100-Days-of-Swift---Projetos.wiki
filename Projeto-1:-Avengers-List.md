@@ -43,17 +43,3 @@
 6. **formatFileName(_:):** Formata o nome do arquivo removendo prefixos e extensões, substituindo hífens por espaços e capitalizando as palavras.
 
   
-
-**Instruções para Configuração**
-
-  
-
-1. **Imagens:** Adicione as imagens dos Vingadores ao projeto. As imagens devem ter o prefixo “avengers” no nome do arquivo (ex: avengers_ironman.jpg).
-
-2. **Storyboard:**
-
-•  Configure a UITableView no storyboard e defina sua classe personalizada como ViewController.
-
-•  Adicione um protótipo de célula à UITableView com o identifier “*Picture*”.
-
-•  Crie um view controller de detalhe (DetailViewController) e configure seu identifier no storyboard como “*Detail*”.
